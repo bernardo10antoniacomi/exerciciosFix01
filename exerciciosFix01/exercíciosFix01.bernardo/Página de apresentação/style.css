@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(23, 44, 44);
+    box-shadow: 0 0 1em gold;
+    justify-content: center;
+    align-items: center;
+}
